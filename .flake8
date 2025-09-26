@@ -12,3 +12,4 @@ exclude =
 ignore = 
     E203,
     W503,
+    F401
